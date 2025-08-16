@@ -1,0 +1,38 @@
+.result-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.result-card {
+  width: 100%;
+  max-width: 640px;
+  background: var(--card-light);
+  padding: 30px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 14px 50px rgba(2,6,23,0.12);
+}
+
+.dark_mode .result-card { background: var(--card-dark); color: var(--text-dark); }
+
+.result-card .user { font-size: 1.1rem; margin: 8px 0 6px; color: rgba(100,116,139,0.95); }
+.result-card .score { font-size: 1.4rem; margin: 6px 0; }
+.result-card .level { font-size: 1.1rem; margin: 6px 0; }
+
+/* background colors by level set on body */
+body.level-junior { background: linear-gradient(135deg,#ecfccb,#bbf7d0); }
+body.level-middle { background: linear-gradient(135deg,#fff7ed,#fde68a); }
+body.level-senior { background: linear-gradient(135deg,#fee2e2,#fecaca); }
+
+.result-actions { margin-top: 18px; }
+.btn.primary {
+  background: linear-gradient(90deg,#6a11cb,#2575fc);
+  color: #fff;
+  border-radius: 10px;
+  padding: 10px 16px;
+  border: none;
+  cursor: pointer;
+}

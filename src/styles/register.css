@@ -1,0 +1,98 @@
+.register-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+  box-sizing: border-box;
+}
+
+.register-card {
+  width: 100%;
+  max-width: 420px;
+  background: var(--card-light);
+  padding: 28px;
+  border-radius: 14px;
+  box-shadow: 0 12px 40px rgba(2,6,23,0.12);
+  text-align: center;
+}
+
+.dark_mode .register-card {
+  background: var(--card-dark);
+}
+
+.title {
+  margin: 0 0 6px;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: inherit;
+}
+
+.subtitle {
+  margin: 0 0 18px;
+  color: rgba(100,116,139,0.9);
+  font-size: 0.95rem;
+}
+
+/* form */
+.register-form .field {
+  text-align: left;
+  margin-bottom: 12px;
+}
+
+.register-form .field span {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+  color: rgba(15,23,36,0.8);
+}
+
+.dark_mode .register-form .field span { color: rgba(226,232,240,0.9); }
+
+.register-form input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(2,6,23,0.06);
+  font-size: 1rem;
+  box-sizing: border-box;
+  background: transparent;
+  color: inherit;
+  outline: none;
+  transition: box-shadow .18s ease, border-color .18s ease;
+}
+
+.register-form input::placeholder { color: rgba(100,116,139,0.6); }
+
+.register-form input:focus {
+  border-color: rgba(37,99,235,0.6);
+  box-shadow: 0 6px 20px rgba(37,99,235,0.08);
+}
+
+/* actions */
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 14px;
+  justify-content: center;
+}
+
+.btn {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn.primary {
+  background: linear-gradient(90deg,#6a11cb,#2575fc);
+  color: #fff;
+  box-shadow: 0 8px 30px rgba(37,99,235,0.14);
+}
+
+.btn.ghost {
+  background: transparent;
+  border: 1px solid rgba(15,23,36,0.06);
+  color: inherit;
+}
